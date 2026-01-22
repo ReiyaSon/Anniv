@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 5-Year Journey | Happy Anniversary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Countdown Overlay - Only disappears at midnight Jan 23, 2026 -->
+    <div class="countdown-overlay" id="countdownOverlay">
+        <div class="countdown-box">
+            <h2><i class="fas fa-gift sparkle"></i> A Special Surprise Awaits <i class="fas fa-gift sparkle"></i></h2>
+            <p>Our 5th anniversary website will unlock at midnight on January 23, 2026</p>
+            
+            <div class="countdown-timer">
+                <div class="countdown-unit">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Days</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Hours</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutes</div>
+                </div>
+                <div class="countdown-unit">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Seconds</div>
+                </div>
+            </div>
+
+            <div class="unlock-message" id="unlockMessage">
+                <i class="fas fa-unlock-alt"></i> The moment is here! Click below to open your gift.
+            </div>
+
+            <button class="unlock-button" id="unlockButton">
+                <i class="fas fa-heart"></i> Open Our Anniversary Website
+            </button>
+
+            <p style="margin-top: 40px; font-size: 1rem; opacity: 0.8;">
+                <i class="fas fa-clock"></i> Current time: <span id="currentTime"></span><br>
+                <i class="fas fa-calendar-star"></i> Unlock time: January 23, 2026, 00:00:00
+            </p>
+        </div>
+    </div>
+
+    <!-- Main Website Content (Hidden until unlocked) -->
+    <div class="container hidden" id="mainContent">
+        <!-- Header -->
+        <header class="header">
+            <h1>Five Years of You & Me <span class="heart">❤️</span></h1>
+            <p>From miles apart to forever close in heart. This is our digital scrapbook for every memory, laugh, and dream we've shared since <strong>January 23, 2021</strong>.</p>
+            <p><i class="fas fa-map-marker-alt"></i> Distance: <span id="distance">29 miles</span> | <i class="far fa-calendar-heart"></i> Today: <span id="todayDate"></span></p>
+        </header>
+
+        <!-- Heartfelt Message Section -->
+        <div class="heartfelt-message">
+            <h2 class="section-title">To My Langga, On Our 5th Anniversary</h2>
+            
+            <div class="message-container">
+                <div class="message-paragraph">
+                    <p>My dearest [Her Name],</p>
+                    
+                    <p>Five years. 1,825 days. 43,800 hours. However you count it, every single moment since we started this journey has been a gift I never knew I needed but now can't imagine living without.</p>
+                    
+                    <p>When we first met, I never could have predicted that the person I was shooting my shot with will be the one I am with now.</p>
+                    
+                    <p>Being in a long-distance relationship isn't easy. There were nights I ached to hold you, moments I wished I could just reach through the screen and wipe away your tears, days when the distance felt like an ocean too wide to cross. But through every challenge, every lonely night, every moment of doubt, there was you. Your voice became my anchor, your texts my sunrise, your love my constant north star.</p>
+                    
+                    <p>I want you to know something: <span class="highlight">I've never regretted us.</span> Not for one second. The distance has only made me appreciate you more. It's taught me that love isn't just about physical presence – it's about choosing someone every single day, even when they're miles away. It's about staying up until 3 AM because neither of us wants to sleep yet. It's about doing our own things separately but feeling like we're together. It's about building a future in our minds while we wait to build one in reality.</p>
+                    
+                    <p>I've loved watching you grow over these five years. I've seen you conquer fears, achieve dreams, and become even more incredible than you already were. I've fallen in love with you fresh every single day – with your kindness, your laughter, your smile, even the way you get cranky when you're hungry. Every version of you is my favorite.</p>
+                    
+                    <p>Our relationship has been built on so much more than just romance. We've built a friendship that forms the bedrock of everything. You're my best friend, my confidante, my partner in crime, my safe place. I can tell you anything – my wildest dreams, my deepest fears, my silliest thoughts – and you never judge, only love.</p>
+                    
+                    <p>Remember our first visit? I was counting down the days like a child before Christmas. And when I finally saw you for the first time, everything else just faded away. That hug – I think I'm still living off the warmth of it. Those few days together felt like a lifetime packed into moments. I still have those fresh memories together, the smell of you lingering in my mind, the photos we took where we're both happy and joyful together.</p>
+                    
+                    <p>The pandemic years tested us in ways I never expected. While the world was falling apart, you were the one constant that kept me sane. Our talks over video call, talking until we forgot what time it was – you turned isolation into intimacy. You proved that distance is just geography when two hearts are synchronized.</p>
+                    
+                    <p>Now, as we enter our fifth year, I find myself dreaming bigger than ever before. I dream of mornings waking up next to you. Of making you coffee just how you like it. Of arguing over what to watch on TV. Of grocery shopping together. Of the mundane, ordinary, beautiful everyday life that I crave with you.</p>
+                    
+                    <p>They say long-distance relationships don't work. But "they" never met you. "They" never experienced a love that grows stronger with every challenge. "They" never knew what it's like to have a partner who's worth every lonely night, every saved penny for tickets, every moment of waiting.</p>
+                    
+                    <p>As an IT student, I'm learning to build systems, code solutions, create technologies. But what we've built together is the most complex, beautiful, perfect system I could ever imagine. It's a love that transcends distance, time zones, and any obstacle life throws our way.</p>
+                    
+                    <p>This website is my love letter to you – to us. Every line of code, every design choice, every word was written with you in mind. It's my way of saying: "I'm here. I'm yours. I'm waiting. And it's all worth it because of you."</p>
+                    
+                    <p>So here's to five years of choosing each other. Here's to every "good morning" and "goodnight." Here's to every future we've planned and every dream we've shared. Here's to the distance that made us stronger and the love that made it bearable.</p>
+                    
+                    <p>I don't know what the next five years hold, but I know one thing for certain: I want to spend them with you. I want to close this distance. I want to build a life with you – not in screens and messages, but in shared spaces and intertwined lives.</p>
+                    
+                    <p>Thank you for being my person. Thank you for loving me across the miles. Thank you for every sacrifice, every effort, every ounce of patience. Thank you for being worth it all.</p>
+                    
+                    <p>Happy 5th anniversary, my love. Here's to us, and to all the tomorrows we'll share.</p>
+                    
+                    <div class="signature">
+                        <p>With all my love, forever and always,</p>
+                        <p class="signature-name">Raymund</p>
+                        <p class="signature-date">January 23, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <h2 class="section-title">Our Memory Gallery</h2>
+        <div class="gallery">
+            <!-- Replace these image URLs with your own photos -->
+            <div class="photo">
+                <img src="/Pics/First.jpeg" alt="Memory 1">
+                <div class="photo-overlay">Our first time together ❤️</div>
+            </div>
+            <div class="photo">
+                <img src="/Pics/Langaaaa.jpg" alt="Memory 2">
+                <div class="photo-overlay">Always my lovely palangga 🌟</div>
+            </div>
+            <div class="photo">
+                <img src="/Pics/Second.jpg" alt="Memory 3">
+                <div class="photo-overlay">Our second time together 🍿</div>
+            </div>
+            <div class="photo">
+                <img src="/Pics/Langga hehe.jpg" alt="Memory 4">
+                <div class="photo-overlay">That smile that I always love 🌅</div>
+            </div>
+        </div>
+
+        <!-- Interactive Messages -->
+        <h2 class="section-title">Little Things I Love About You</h2>
+        <div class="messages">
+            <div class="message-card" data-message="1">
+                <i class="fas fa-heart"></i>
+                <h3>Your Smile</h3>
+                <div class="secret-message" id="msg1">The way you laugh when you're genuinely happy – it's my favorite sound in the world. I could listen to it forever.</div>
+            </div>
+            <div class="message-card" data-message="2">
+                <i class="fas fa-star"></i>
+                <h3>Your Kindness</h3>
+                <div class="secret-message" id="msg2">How you care about people, even strangers. Your compassion makes me want to be a better person.</div>
+            </div>
+            <div class="message-card" data-message="3">
+                <i class="fas fa-moon"></i>
+                <h3>You</h3>
+                <div class="secret-message" id="msg3">You make loving worth it, make things brighter, loving you is the best decision ever.</div>
+            </div>
+        </div>
+
+        <!-- Final Promise -->
+        <div class="final-note">
+            <h2>My Promise to You</h2>
+            <p>I promise to keep choosing you, every single day. I promise to work toward closing this distance. I promise to be patient, understanding, and always honest. I promise to build a future with you – one where "goodnight" means turning off the light next to you, not ending a call.</p>
+            <p>I promise that no matter how many miles separate us, my heart is always with you. And I promise that one day, sooner than we think, we won't be counting miles anymore – we'll be making a home.</p>
+            <div class="promise-seal">
+                <i class="fas fa-heart-circle-check"></i>
+                <p>Forever yours,<br><span class="promise-name">Raymund]</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
